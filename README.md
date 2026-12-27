@@ -3,6 +3,21 @@
 A graph-based memory layer for agent systems, capturing events,
 decisions, entities, and relationships with explainable queries.
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- On macOS: 1 test passes.
+- `python -m amg.cli ingest --events examples/meeting.json --out out` runs without errors.
+<!-- current-status:end -->
+
 ## Quickstart
 
 ```bash
